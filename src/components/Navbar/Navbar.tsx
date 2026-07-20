@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Button, Layout } from 'antd';
 import { HashLink as Link } from 'react-router-hash-link';
-import { MenuOutlined } from '@ant-design/icons';
+//import { MenuOutlined } from '@ant-design/icons';
 import { useLocation } from 'react-router-dom';
 import logo from '../../assets/images/Logo1.svg';
 
@@ -10,20 +10,20 @@ import './index.scss';
 const { Header } = Layout;
 
 const Navbar: React.FC = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  //const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const location = useLocation();
 
-  const toggleMenu = () => {
-    setIsMenuOpen((prev) => {
-      if (!prev) {
-        document.body.style.overflow = 'hidden';
-      } else {
-        document.body.style.overflow = 'auto';
-      }
-      return !prev;
-    });
-  };
+  // const toggleMenu = () => {
+  //   setIsMenuOpen((prev) => {
+  //     if (!prev) {
+  //       document.body.style.overflow = 'hidden';
+  //     } else {
+  //       document.body.style.overflow = 'auto';
+  //     }
+  //     return !prev;
+  //   });
+  // };
 
   useEffect(() => {
     const handleResize = () => {
