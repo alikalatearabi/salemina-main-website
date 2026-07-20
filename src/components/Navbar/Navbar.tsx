@@ -3,7 +3,7 @@ import { Button, Layout } from 'antd';
 import { HashLink as Link } from 'react-router-hash-link';
 import { MenuOutlined } from '@ant-design/icons';
 import { useLocation } from 'react-router-dom';
-import logo from '../../assets/images/Logo.svg';
+import logo from '../../assets/images/Logo1.svg';
 
 import './index.scss';
 
@@ -45,9 +45,9 @@ const Navbar: React.FC = () => {
 
   return (
     <Layout>
-      <Header style={{ zIndex: 1, width: '100%' }} className="navbar">
+      <Header style={{ zIndex: 1000, width: '100%' }} className="navbar">
         <Link to={'/'} className="logo">
-          <img src={logo} alt="logo" style={{ width: '45px', marginTop: '25px' }} />
+          <img src={logo} alt="logo" style={{ height: '32px', marginTop: '25px' }} />
         </Link>
 
         {/* Desktop Menu */}
@@ -65,20 +65,29 @@ const Navbar: React.FC = () => {
               </li>
               <li>
                 {isHomePage ? (
-                  <Link smooth to="#dependency">
-                    بیانیه سالمینا
+                  <Link smooth to="/aboutUs">
+                 نحوه کارکرد
                   </Link>
                 ) : (
-                  <Link to="/dependency">بیانیه سالمینا</Link>
+                  <Link to="/howItWorks">نحوه کارکرد</Link>
                 )}
               </li>
               <li>
                 {isHomePage ? (
-                  <Link smooth to="#aboutSection">
-                    درباره ما
+                  <Link smooth to="/aboutUs">
+                  درباره ما
                   </Link>
                 ) : (
-                  <Link to="/story">درباره ما</Link>
+                  <Link to="/aboutUs">درباره ما</Link>
+                )}
+              </li>
+              <li>
+                {isHomePage ? (
+                  <Link smooth to="/contactUsSection">
+                    تماس با ما
+                  </Link>
+                ) : (
+                  <Link to="/contactUsSection">تماس با ما </Link>
                 )}
               </li>
               <li>
@@ -87,18 +96,20 @@ const Navbar: React.FC = () => {
                     وبلاگ
                   </Link>
                 ) : (
-                  <Link to="/blog">وبلاگ</Link>
+                  <Link to="/#blogSection">وبلاگ</Link>
                 )}
               </li>
             </ul>
+            
           </nav>
         )}
-
-        <Button type="primary" href="" download className="headerDownloadButton">
+        <Button type="primary" href="" download className="headerDownloadButton" style={{ height: '40px' }} >
           دانلود سالمینا
         </Button>
 
-        {/* Mobile Hamburger Menu */}
+        
+ {/* Mobile Hamburger Menu */}
+ {/*
         {isMobile && (
           <>
             {isMenuOpen && <div className={`overlay ${isMenuOpen ? 'active' : ''}`} onClick={toggleMenu}></div>}
@@ -144,11 +155,22 @@ const Navbar: React.FC = () => {
                   </li>
                   <li>
                     {isHomePage ? (
+                      <Link smooth to="#contactUsSection" onClick={toggleMenu}>
+                        تماس با ما
+                      </Link>
+                    ) : (
+                      <Link to="/contactUsSection" onClick={toggleMenu}>
+                        تماس با ما
+                      </Link>
+                    )}
+                  </li>
+                  <li>
+                    {isHomePage ? (
                       <Link smooth to="#blogSection" onClick={toggleMenu}>
                         وبلاگ
                       </Link>
                     ) : (
-                      <Link to="/blog" onClick={toggleMenu}>
+                      <Link to="/#blogSection" onClick={toggleMenu}>
                         وبلاگ
                       </Link>
                     )}
@@ -159,6 +181,8 @@ const Navbar: React.FC = () => {
             <MenuOutlined className="menuToggle" onClick={toggleMenu} />
           </>
         )}
+        */}
+       
       </Header>
     </Layout>
   );

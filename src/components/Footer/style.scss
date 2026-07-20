@@ -1,20 +1,28 @@
 .footer {
-    background-color: white;
+    background-color: #ffffff; 
     width: 100%;
-    height: 400px;
-    clip-path: ellipse(150% 100% at 50% 100%);
-    padding: 30px 120px;
+    height: auto;
+    clip-path: ellipse(150% 100% at 50% 100%); 
+    
+    padding: 60px 120px 40px;
     font-family: 'yekan';
+    direction: rtl;
+
+    margin-top: -30px; 
+    position: relative; 
+    z-index: 1; 
 
     .footerTitle {
         display: flex;
         align-items: center;
         justify-content: center;
+        margin-bottom: 40px;
 
         h1 {
             color: #018A08;
-            font-size: 40px;
-            font-weight: 700;
+            font-size: 45px;
+            font-weight: 900;
+            margin: 0;
         }
     }
 
@@ -22,130 +30,189 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        width: 50%;
-        margin: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+        width: 100%;
+        margin: 0 auto 40px auto;
 
         .footerLink {
+            display: inline-block;
             cursor: pointer;
-            border: 1px solid #232A34;
-            padding: 10px 25px;
-            border-radius: 15px;
+            border: 1px solid #464e59;
+            background-color: white;
+            color: #464e59;
+            padding: 10px 0;
+            width: 100px;
+            text-align: center;
+            border-radius: 10px;
             font-size: 16px;
-            margin-right: 10px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s;
+
+            &:hover {
+                color: #018A08;
+                border-color: #018A08;
+            }
         }
     }
 
     .footerDownloadLinksWrapper {
         display: flex;
         align-items: center;
-        justify-content: space-between;
-        margin: 30px auto;
-        width: 40%;
-        direction: rtl;
+        justify-content: center;
+        gap: 20px;
+        margin: 0 auto 40px auto;
+        width: 100%;
+        
+
+        .directDownload,
+        .unDirectDownload {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            font-family: 'yekan';
+            font-size: 16px;
+            padding: 25px 20px;
+            border-radius: 12px;
+            border: none;
+            color: white;
+            box-shadow: none;
+            width: 174px;
+
+            img {
+                width: 24px;
+                object-fit: contain;
+            }
+        }
 
         .directDownload {
             background-color: #018A08;
-            font-family: 'yekan';
-            font-size: 16px;
-            padding: 20px 15px;
-            border-radius: 12px;
-
             &:hover {
-                background: #018A08 !important;
+                background: #007306 !important;
+                color: white !important;
             }
         }
 
         .unDirectDownload {
             background-color: #181D25;
-            font-family: 'yekan';
-            font-size: 16px;
-            padding: 20px 15px;
-            border-radius: 12px;
-
             &:hover {
-                background: #181D25 !important;
+                background: #232a34 !important;
+                color: white !important;
             }
         }
     }
 
     .footerSocialMedia {
-        width: 8%;
-        margin: auto;
         display: flex;
         align-items: center;
-        justify-content: space-between;
+        justify-content: center;
+        gap: 30px;
+        margin: 0 auto 50px auto;
+
+        a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s;
+
+            img {
+                width: 30px;
+                height: 30px;
+                object-fit: contain;
+            }
+
+            &:hover {
+                transform: scale(1.1);
+            }
+        }
     }
 
-    // Responsive styles for smaller screens
-    @media (max-width: 768px) {
-        padding: 20px 15px;
-        height: auto;
-        clip-path: ellipse(200% 100% at 50% 100%);
+    .footerCopyright {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+        flex-wrap: wrap;
 
-        .footerTitle {
-            h1 {
-                font-size: 35px;
-            }
+        span {
+            color: #013C04;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .separator {
+            width: 7px;
+            height: 7px;
+            background-color: #013C04;
+        }
+    }
+
+    @media (max-width: 992px) {
+        padding: 50px 50px 30px;
+
+        .footerLinksWrapper .footerLink {
+            padding: 10px 0;
+            width: 140px;
+            font-size: 15px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        padding: 40px 20px 20px;
+        clip-path: ellipse(200% 100% at 50% 100%);
+        margin-top: -20px;
+
+        .footerTitle h1 {
+            font-size: 35px;
         }
 
         .footerLinksWrapper {
-            align-items: flex-start;
-            flex-wrap: wrap;
-            display: flex;
-            justify-content: space-between;
-            width: 90%;
-
+            gap: 10px;
+            
             .footerLink {
-                width: 45%;
-                border: 1px solid #232A34;
-                font-weight: bold;
-                margin: 5px 0;
-                text-align: center;
-                border-radius: 15px;
+                padding: 8px 0;
+                width: 120px;
+                font-size: 14px;
             }
         }
 
         .footerDownloadLinksWrapper {
             flex-direction: column;
-            align-items: center;
-            width: 100%;
+            gap: 15px;
 
             .directDownload,
             .unDirectDownload {
-                border-radius: 15px;
-                width: 90%;
-                margin: 5px 0;
-                padding: 30px 0;
-                font-size: 20px;
+                width: 100%;
+                max-width: 320px;
             }
         }
 
-        .footerSocialMedia {
-            width: 40%; 
-            margin-top: 20px;
-            :first-child{
-                width: 40px;
-            }
-            :last-child{
-                width: 55px;
+        .footerCopyright {
+            gap: 15px;
+            
+            span {
+                font-size: 14px;
             }
         }
     }
 
     @media (max-width: 576px) {
-        .footerLink {
-            font-size: 12px !important;
+        .footerLinksWrapper .footerLink {
+            font-size: 13px;
+            padding: 8px 0;
+            width: 100px;
+        }
+        
+        .footerCopyright {
+            flex-direction: column;
+            gap: 15px;
+            text-align: center;
+            
+            .separator {
+                display: none;
+            }
         }
     }
-
 }
-
-.footerLink {
-    color: inherit; /* Match the parent text color */
-    text-decoration: none; /* Remove the underline */
-    cursor: pointer;
-  
-    &:hover {
-      color: #018A08; /* Change color on hover */
-    }
-  }

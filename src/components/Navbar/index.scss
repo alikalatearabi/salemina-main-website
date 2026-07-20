@@ -1,6 +1,6 @@
 .ant-layout-header {
     background: #fff;
-    padding: 0 20px;
+    padding: 0 120px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -8,8 +8,8 @@
     height: 70px;
     position: fixed;
     width: 100%;
+    z-index: 1000;
 }
-
 .navbar .logo {
     font-size: 30px;
     font-weight: 700;
@@ -31,7 +31,6 @@
     background: #45a049 !important;
 }
 
-/* Desktop Menu Styles */
 .desktopMenu {
     ul {
         display: flex;
@@ -56,7 +55,6 @@
     }
 }
 
-/* Hamburger Menu Styles for Mobile */
 .menuToggle {
     display: none;
     font-size: 24px;
@@ -69,12 +67,12 @@
     position: fixed;
     top: 0px;
     right: 0;
-    background-color: #e7f1e8;
-    width: 70%;
+    background-color: #F9FAFB;
+    width: 65%;
     height: 100%;
     transform: translateX(100%);
     transition: transform 0.3s ease-in-out;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.05);
     z-index: 1000;
 
     &.open {
@@ -86,40 +84,50 @@
         flex-direction: column;
         align-items: center;
         height: 100%;
-        padding: 40px 0 0 0;
+        padding: 25px 15px 0 15px;
         position: relative;
+        box-sizing: border-box;
 
-        .mobileDownloadButton{
-            position: absolute;
-            bottom: 20px;
-            width: 80%;
+        img {
+            width: 55px !important;
+            margin-bottom: 12px !important;
         }
-        
+
+        .mobileDownloadButton {
+            position: absolute;
+            bottom: 25px;
+            width: 85%;
+            height: 40px;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
 
         ul {
             list-style: none;
-            margin: 0;
+            margin: 10px 0 0 0;
             padding: 0;
-            width: 80%;
+            width: 90%;
 
             li {
-                text-align: center;
-                padding: 5px 0;
-                border-bottom: 1px solid #018A08;
+                text-align: right;
+                margin-bottom: 2px;
 
                 a {
                     display: block;
                     text-decoration: none;
-                    color: #018A08;
-                    font-size: 18px;
+                    color: #013C04;
+                    font-size: 15px;
                     font-family: 'yekan';
-                    font-weight: bold;
-                    transition: color 0.3s ease;
+                    font-weight: 700;
+                    padding: 5px 12px;
+                    border-radius: 8px;
+                    transition: all 0.2s ease-in-out;
 
-                    &:hover {
+                    &:hover, &:active {
                         color: #018A08;
-                        background-color: rgba(0, 136, 0, 0.1);
-                        /* Subtle hover effect */
+                        background-color: rgba(1, 138, 8, 0.06);
                     }
                 }
             }
@@ -144,7 +152,6 @@
     }
 }
 
-
 .menuToggle {
     display: block;
     font-size: 24px;
@@ -155,6 +162,9 @@
 }
 
 @media (max-width: 768px) {
+    .ant-layout-header {
+        padding: 0 20px !important; 
+    }
     .desktopMenu {
         display: none;
     }

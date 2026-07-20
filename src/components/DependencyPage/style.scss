@@ -22,24 +22,20 @@
 
 .content-section {
     padding: 20px 80px;
-    /* Add padding for spacing */
-    background: #f9f9f9;
-    /* Light color background */
-    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
-    /* Optional: Subtle shadow for elevation */
     margin: auto;
     width: 90%;
+    box-sizing: border-box;
 }
 
 .first-section {
     border-radius: 10px 10px 0 0;
+    margin-top: -50px;
 }
 
 .last-section {
     margin-bottom: 70px;
     border-radius: 0 0 10px 10px;
 }
-
 
 .section-title {
     font-weight: bold;
@@ -74,7 +70,6 @@
     margin-bottom: 100px;
 }
 
-/* Responsive Styles */
 @media (max-width: 768px) {
     .dependency-image {
         height: 250px;
@@ -86,10 +81,13 @@
     }
 
     .content-section {
-        .content-section {
-            padding: 20px;
-            margin-bottom: 15px;
-        }
+        padding: 20px 25px !important;
+        width: 100% !important;
+        margin-bottom: 15px;
+    }
+
+    .first-section {
+        margin-top: -35px !important;
     }
 
     .section-title {
@@ -109,6 +107,10 @@
 }
 
 @media (max-width: 480px) {
+    .content-section {
+        padding: 15px 20px !important;
+        width: 100% !important;
+    }
 
     .image-clip {
         clip-path: ellipse(95% 100% at 50% 100%);

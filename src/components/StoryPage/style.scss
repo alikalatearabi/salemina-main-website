@@ -20,17 +20,17 @@
     transform: translateY(-50px);
 }
 
-/* Content Section Updates */
-.story-page-container .content-section {
+.content-section {
     padding: 20px 80px;
-    background: #f9f9f9;
-    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
     margin: auto;
     width: 90%;
+    text-align: right;
+    box-sizing: border-box;
 }
 
 .story-page-container .first-section {
     border-radius: 10px 10px 0 0;
+    margin-top: -50px;
 }
 
 .story-page-container .last-section {
@@ -45,29 +45,26 @@
     margin-bottom: 0;
 }
 
-.text-content,
-.story-list-item {
+.text-content {
     color: #464e59;
     line-height: 1.6;
     font-size: 22px;
 }
 
 .story-list {
-    list-style: none;
+    list-style-type: disc;
+    padding-right: 25px;
     padding-left: 0;
-    margin: 0;
+    margin-top: 30px;
 }
 
 .story-list-item {
-    margin-bottom: 10px;
-    background-color: #ffffff6c;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
-    color: #013c04;
+    color: #464e59;
+    font-size: 20px;
+    line-height: 2.2;
+    margin-bottom: 20px;
 }
 
-/* Responsive styles */
 @media (max-width: 768px) {
     .story-image {
         height: 250px;
@@ -80,26 +77,36 @@
     }
 
     .story-page-container .content-section {
-        padding: 20px;
+        padding: 20px 25px !important;
+        width: 100% !important;
         margin-bottom: 15px;
+    }
+
+    .story-page-container .first-section {
+        margin-top: -30px !important;
     }
 
     .section-title {
         font-size: 28px;
     }
 
-    .text-content,
-    .story-list-item {
+    .text-content {
         font-size: 18px;
     }
 
     .story-list-item {
-        padding: 15px;
-        margin-bottom: 10px;
+        font-size: 16px;
+        line-height: 2;
+        margin-bottom: 15px;
     }
 }
 
 @media (max-width: 480px) {
+    .story-page-container .content-section {
+        padding: 15px 20px !important;
+        width: 100% !important;
+    }
+
     .ellipse-background {
         clip-path: ellipse(95% 100% at 50% 100%);
     }
@@ -108,14 +115,13 @@
         font-size: 24px;
     }
 
-    .text-content,
-    .story-list-item {
+    .text-content {
         font-size: 16px;
         line-height: 1.4;
     }
 
     .story-list-item {
-        padding: 10px;
-        margin-bottom: 8px;
+        font-size: 15px;
+        margin-bottom: 12px;
     }
 }

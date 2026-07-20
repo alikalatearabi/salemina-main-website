@@ -2,7 +2,7 @@ import { Button } from 'antd';
 import downloadIcon from '../../assets/icons/download.svg'
 import bazarIcon from '../../assets/icons/cafeBazar.svg'
 import myketIcon from '../../assets/icons/myket.svg'
-import homeImage from '../../assets/images/home.png'
+import homeImage from '../../assets/images/home1.svg'
 
 import './style.scss'
 

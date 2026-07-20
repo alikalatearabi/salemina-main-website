@@ -11,7 +11,7 @@ import InfoCard from './components/Information/infoCard';
 import { infoCardText } from './components/Information/infoCardDesc';
 import Dependency from './components/Dependency/dependency';
 import Story from './components/Story/story';
-// import Blog from './components/Blog/blog';
+import Blog from './components/Blog/blog';
 import Footer from './components/Footer/footer';
 import DependencyPage from './components/DependencyPage/dependency_page';
 import StoryPage from './components/StoryPage/story_page';
@@ -26,7 +26,7 @@ const App: React.FC = () => {
       <ScrollToTop />
       <Layout style={{ height: '100%' }}>
         <Navbar />
-        <Content style={{ backgroundColor: '#fff', height: 'Calc(100% - 70px)' }}>
+        <Content style={{ backgroundColor: '#fff', height: 'Calc(100% - 120px)' }}>
           <Routes>
             <Route path='/' element={
               <>
@@ -42,10 +42,10 @@ const App: React.FC = () => {
                 />
                 <InfoCard title={infoCardText[1].title} description={infoCardText[1].description} direction='ltr' justify='end' image={infoCardText[1].image} />
                 <InfoCard title={infoCardText[2].title} description={infoCardText[2].description} direction='rtl' justify='justify' image={infoCardText[2].image} />
-                {/*<InfoCard title={infoCardText[3].title} description={infoCardText[3].description} direction='ltr' justify='end' image={infoCardText[3].image} /> */}
+                {<InfoCard title={infoCardText[3].title} description={infoCardText[3].description} direction='ltr' justify='end' image={infoCardText[3].image} /> }
                 <Dependency />
                 <Story />
-                {/* <Blog /> */}
+                {<Blog />}
               </>
             }>
             </Route>

@@ -1,71 +1,79 @@
 .infoCard {
     width: 100%;
-    height: 50%;
-    padding: 100px 120px;
+     padding: 100px 120px;
     font-family: 'yekan';
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 40px; 
 
     .infoCardText {
-        width: 60%;
-        background-color: #f7f7f7d8;
-        padding: 30px;
-        border-radius: 30px;
-        box-shadow: 0 1px 2px rgb(233, 233, 233);
+        width: 55%; 
 
-        h2{
+        h2 {
             font-size: 35px;
             color: #013C04;
+            text-align: right; 
+            margin-bottom: 20px;
         }
 
-        p{
+        p {
            font-size: 20px;
-           text-align: justify;
+           text-align: right; 
            color: #464E59; 
+           line-height: 1.8; 
         }
     }
 
-        /* Responsive adjustments */
-        @media (max-width: 1024px) {
-            padding: 50px;
-    
-            .infoCardText h2 {
-                font-size: 28px;
-            }
-    
-            .infoCardText p {
-                font-size: 18px;
+    .infoCardImage {
+        width: 50%; 
+        display: flex;
+        justify-content: center;
+
+        img {
+            width: 100%;
+            height: auto;
+            max-width: 450px;
+            object-fit: contain; 
+
+            filter: drop-shadow(0px 15px 20px rgba(0, 0, 0, 0.15));
+        }
+    }
+
+    /* === Responsive adjustments === */
+    @media (max-width: 1024px) {
+        padding: 50px;
+
+        .infoCardText h2 {
+            font-size: 28px;
+        }
+
+        .infoCardText p {
+            font-size: 18px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        padding: 40px 20px;
+
+        .infoCardText {
+            width: 100%;
+            margin-bottom: 30px;
+            order: 2; 
+
+            h2, p {
+                text-align: center;
             }
         }
-    
-        @media (max-width: 768px) {
-            flex-direction: column;
-            text-align: center;
-            padding: 20px;
-            height: unset;
-    
-            .infoCardText {
-                width: 100%;
-                margin-bottom: 20px;
-                order: 2;
-            }
-    
-            .infoCardText h2 {
-                font-size: 24px;
-                margin-bottom: 0;
-            }
-    
-            .infoCardText p {
-                font-size: 18px;
-                margin-top: 5px;
-            }
-    
+
+        .infoCardImage {
+            width: 100%;
+            order: 1; 
+            
             img {
-                order: 1;
-                width: 100%;
                 max-width: 300px; 
-                height: auto;
             }
         }
+    }
 }

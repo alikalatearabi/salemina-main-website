@@ -1,27 +1,29 @@
-import './style.scss';
-import { Link } from 'react-router-dom';
+import React from 'react';
 
 interface BlogCardProps {
   image: string;
   title: string;
   description: string;
-  id: string; // Add an ID or unique identifier for the blog
+  link: string;
 }
 
-const BlogCard: React.FC<BlogCardProps> = ({ image, title, description, id }) => {
+const BlogCard: React.FC<BlogCardProps> = ({ image, title, description, link }) => {
   return (
-    <Link to={`/blog/${id}`} className="blogCardLink"> 
+    <a href={link} className="blogCardLink"> 
       <div className="blogCard">
         <img src={image} alt="blogCardImage" className="blogCardImage" />
         <div className="blogCardText">
-          <h3>{title}</h3>
+          <h3 dangerouslySetInnerHTML={{ __html: title }}></h3>
           <p>{description}</p>
-        </div>
-        <div className="blogShowMoreWrapper">
-          <span>مشاهده بیشتر</span>
+          <div className="blogShowMore">
+            <span>مشاهده بیشتر</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M19 12H5M12 19l-7-7 7-7" />
+            </svg>
+          </div>
         </div>
       </div>
-    </Link>
+    </a>
   );
 };
 

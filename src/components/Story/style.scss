@@ -1,15 +1,19 @@
 .story {
     direction: rtl;
-    padding: 0px 120px;
+    padding: 100px 120px;
     font-family: 'yekan';
-    height: 450px;
-    background-color: #eeeeee;
-    // clip-path: ellipse(170% 100% at 50% 100%);
+    min-height: 400px;
+    background-color: #ffffff;
+    clip-path: ellipse(150% 100% at 50% 100%);
+    margin-top: -50px; 
+    position: relative; 
+    z-index: 1; 
     display: flex;
     flex-direction: column;
     align-items: start;
-    justify-content: start;
-    font-family: 'yekan';
+    justify-content: center;
+    will-change: clip-path;
+    transform: translateZ(0);
 
     h2 {
         color: #013C04;
@@ -20,7 +24,8 @@
     p {
         color: #464E59;
         font-size: 20px;
-        text-align: justify;
+        text-align: right;
+        line-height: 1.8;
     }
 
     span {
@@ -33,13 +38,14 @@
         align-items: center;
         justify-content: space-between;
         width: 130px;
+        text-decoration: none;
     }
 
-    // Responsive adjustments
     @media (max-width: 768px) {
-        // clip-path: ellipse(250% 100% at 50% 100%);
-        padding: 50px 30px;
+        padding: 60px 30px;
         height: auto;
+        clip-path: ellipse(250% 100% at 50% 100%);
+        //margin-top: -15px !important;
 
         h2 {
             font-size: 28px;
@@ -47,19 +53,6 @@
 
         p {
             font-size: 18px;
-        }
-
-        .storyLink {
-            width: 30%;
-            background-color: #d8eed9;
-            padding: 10px 20px;
-            border-radius: 15px;
-        }
-    }
-
-    @media (max-width: 428px) {
-        .storyLink {
-            width: 100%;
         }
     }
 }

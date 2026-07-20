@@ -4,20 +4,22 @@ interface InfoCardProps {
     title: string;
     description: string;
     direction: 'rtl' | 'ltr';
-    justify: 'justify' | 'end';
+    justify?: string; // این رو دیگه استفاده نمی‌کنیم ولی برای ارور ندادن تایپ‌اسکریپت نگهش داشتم
     image: string;
     id?: string; 
 }
 
-const InfoCard: React.FC<InfoCardProps> = ({ title, description, direction, justify, image, id }) => {
+const InfoCard: React.FC<InfoCardProps> = ({ title, description, direction, image, id }) => {
     return (
-        <div id={id} className="infoCard" style={{ direction: direction, textAlign: justify }}>
+        <div id={id} className="infoCard" style={{ direction: direction }}>
             <div className="infoCardText">
                 <h2>{title}</h2>
-                <p style={{ textAlign: justify }}>{description}</p>
+                <p>{description}</p>
             </div>
-            <div>
-                <img src={image} alt="infoImage" style={{width: '200px', borderRadius: '20px', boxShadow: '0 4px 8px rgba(0, 0, 0, 0.2)'}} />
+            
+            {/* استایل‌های خطی عکس پاک شد و بهش کلاس دادیم */}
+            <div className="infoCardImage"> 
+                <img src={image} alt={title} />
             </div>
         </div>
     );
