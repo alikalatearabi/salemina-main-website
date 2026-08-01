@@ -13,7 +13,7 @@ const Home = () => {
                 <h1>سالمینا</h1>
                 <p>دستیار دیجیتال شما در انتخاب سالم ترین هاست</p>
                 <div className='buttonsWrapper'>
-                    <Button type="primary" className='directDownload downloadButton' href="" download>
+                    <Button type="primary" disabled className='directDownload downloadButton' href="" download>
                         <img src={downloadIcon} />
                         <span>دانلود مستقیم</span>
                     </Button>

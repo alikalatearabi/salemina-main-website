@@ -9,7 +9,7 @@ interface BlogCardProps {
 
 const BlogCard: React.FC<BlogCardProps> = ({ image, title, description, link }) => {
   return (
-    <a href={link} className="blogCardLink"> 
+    <a href={link} target="_blank" rel="noopener noreferrer" className="blogCardLink"> 
       <div className="blogCard">
         <img src={image} alt="blogCardImage" className="blogCardImage" />
         <div className="blogCardText">

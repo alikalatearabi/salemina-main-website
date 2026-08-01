@@ -1,6 +1,6 @@
 .infoCard {
     width: 100%;
-     padding: 100px 120px;
+    padding: 100px 120px;
     font-family: 'yekan';
     display: flex;
     align-items: center;
@@ -9,19 +9,26 @@
 
     .infoCardText {
         width: 55%; 
+        direction: rtl !important; 
+        text-align: right;
 
         h2 {
             font-size: 35px;
             color: #013C04;
             text-align: right; 
             margin-bottom: 20px;
+            direction: rtl;
         }
 
         p {
            font-size: 20px;
-           text-align: right; 
+           text-align: justify; 
+           text-align-last: right; 
+           direction: rtl;
            color: #464E59; 
            line-height: 1.8; 
+           letter-spacing: normal !important;
+           word-spacing: normal !important;
         }
     }
 
@@ -35,7 +42,6 @@
             height: auto;
             max-width: 450px;
             object-fit: contain; 
-
             filter: drop-shadow(0px 15px 20px rgba(0, 0, 0, 0.15));
         }
     }
@@ -54,7 +60,7 @@
     }
 
     @media (max-width: 768px) {
-        flex-direction: column;
+        flex-direction: column !important;
         padding: 40px 20px;
 
         .infoCardText {
@@ -62,8 +68,13 @@
             margin-bottom: 30px;
             order: 2; 
 
-            h2, p {
+            h2 {
                 text-align: center;
+            }
+
+            p {
+                text-align: justify;
+                text-align-last: right;
             }
         }
 

@@ -6,7 +6,7 @@
     direction: rtl;
     padding: 50px 120px 120px 120px;
     font-family: 'yekan';
-    clip-path: ellipse(180% 100% at 50% 100%);
+    clip-path: ellipse(150% 100% at 50% 100%);
 
     .lowerArc {
         position: absolute;
@@ -59,6 +59,8 @@
                 color: #015B05;
                 font-size: 17px;
                 line-height: 1.6;
+                text-align: justify;
+                display: block;
             }
 
             .featureCardIcon {
@@ -86,7 +88,7 @@
 
     @media (max-width: 768px) {
         height: fit-content;
-        clip-path: ellipse(350% 100% at 50% 100%);
+        clip-path: ellipse(200% 100% at 50% 100%);
         padding: 20px 20px 150px 20px;
         width: 100%;
 

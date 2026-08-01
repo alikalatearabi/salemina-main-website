@@ -5,10 +5,33 @@
   font-style: normal;
 }
 
+html {
+  zoom: 125%;
+  -moz-transform: scale(1.25);
+  -moz-transform-origin: 0 0;
+}
+
 html, body {
   height: 100%;
   margin: 0;
+  padding: 0;
+  font-family: 'yekan', sans-serif;
+  direction: rtl;
+}
+
+#root {
   margin: 0;
   padding: 0;
-  font-family: 'yekan';
+  height: 100%;
+}
+
+p, article {
+  text-align: justify;
+  text-align-last: right; 
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+}
+
+h1, h2, h3, h4, h5, h6, .ant-typography-title {
+  text-align: right;
 }

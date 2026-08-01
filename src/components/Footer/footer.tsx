@@ -26,7 +26,7 @@ export default function Footer() {
       </div>
       
       <div className='footerDownloadLinksWrapper'>
-        <Button type="primary" className='directDownload' href="" download>
+        <Button type="primary" disabled className='directDownload' href="" download>
           <img src={downloadIcon} alt='directDownloadButton' />
           <span>دانلود مستقیم</span>
         </Button>

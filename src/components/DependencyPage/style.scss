@@ -35,6 +35,8 @@
 .last-section {
     margin-bottom: 70px;
     border-radius: 0 0 10px 10px;
+    border-top: 1px solid #E2E8F0;
+    padding-top: 40px;
 }
 
 .section-title {
@@ -77,6 +79,7 @@
 
     .image-clip {
         height: 70px;
+        clip-path: ellipse(80% 100% at 50% 100%);
         transform: translateY(-35px);
     }
 

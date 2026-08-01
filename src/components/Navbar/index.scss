@@ -1,6 +1,6 @@
 .ant-layout-header {
     background: #fff;
-    padding: 0 120px;
+    padding: 0 40px; 
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -9,12 +9,22 @@
     position: fixed;
     width: 100%;
     z-index: 1000;
+
+    @media (min-width: 1400px) {
+        padding: 0 120px;
+    }
+
+    @media (max-width: 1024px) {
+        padding: 0 20px;
+    }
 }
+
 .navbar .logo {
     font-size: 30px;
     font-weight: 700;
     color: #018A08;
     font-family: 'yekan';
+    white-space: nowrap;
 }
 
 .navbar .headerDownloadButton {
@@ -25,6 +35,7 @@
     border-radius: 10px;
     padding: 0px 15px;
     z-index: 1;
+    white-space: nowrap;
 }
 
 .navbar .headerDownloadButton:hover {
@@ -34,18 +45,23 @@
 .desktopMenu {
     ul {
         display: flex;
+        align-items: center;
         list-style: none;
         margin: 0;
         padding: 0;
+       gap: 40px; 
 
         li {
-            margin: 0 20px;
+            margin: 0;
+            white-space: nowrap;
 
             a {
                 text-decoration: none;
-                font-size: 18px;
+                font-size: 17px;
                 color: #212B36;
                 font-family: 'yekan';
+                white-space: nowrap; 
+                display: inline-block;
 
                 &:hover {
                     color: #018A08;
@@ -161,7 +177,7 @@
     z-index: 1100;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 992px) {
     .ant-layout-header {
         padding: 0 20px !important; 
     }

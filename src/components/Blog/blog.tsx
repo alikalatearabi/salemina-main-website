@@ -59,7 +59,7 @@ export default function Blog() {
                         <div className="blogTitleWrapper">
                             <h2>بلاگ</h2>
                         </div>
-                        <a href="https://salemina.com/blog/" className="blogButtonWrapper">
+                        <a href="https://salemina.com/blog/" target="_blank" rel="noopener noreferrer" className="blogButtonWrapper">
                             <Button type="primary" className="blogTitleButton">مشاهده همه</Button>
                         </a>
                     </div>
