@@ -55,13 +55,13 @@
                 margin: 12px 0 6px 0;
             }
 
-            span {
-                color: #015B05;
-                font-size: 17px;
-                line-height: 1.6;
-                text-align: justify;
-                display: block;
-            }
+            .featureCardDesc {
+        color: #015B05;
+        font-size: 17px;
+        line-height: 1.6;
+        text-align: justify;
+        text-align-last: right;
+    }
 
             .featureCardIcon {
                 width: 55px;
@@ -88,7 +88,7 @@
 
     @media (max-width: 768px) {
         height: fit-content;
-        clip-path: ellipse(200% 100% at 50% 100%);
+        clip-path: ellipse(200% 50% at 50% 50%);
         padding: 20px 20px 150px 20px;
         width: 100%;
 

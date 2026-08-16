@@ -27,6 +27,7 @@ html, body {
 
 p, article {
   text-align: justify;
+  text-justify: inter-word;
   text-align-last: right; 
   letter-spacing: normal !important;
   word-spacing: normal !important;

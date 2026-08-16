@@ -1,4 +1,5 @@
 import React from 'react';
+import JustifyText from '../JustifyText/justifyText';
 
 interface BlogCardProps {
   image: string;
@@ -14,7 +15,7 @@ const BlogCard: React.FC<BlogCardProps> = ({ image, title, description, link }) 
         <img src={image} alt="blogCardImage" className="blogCardImage" />
         <div className="blogCardText">
           <h3 dangerouslySetInnerHTML={{ __html: title }}></h3>
-          <p>{description}</p>
+          <JustifyText text={description} className="blogDesc" />
           <div className="blogShowMore">
             <span>مشاهده بیشتر</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

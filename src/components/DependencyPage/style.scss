@@ -29,9 +29,8 @@
 
 .first-section {
     border-radius: 10px 10px 0 0;
-    margin-top: -50px;
+    margin-top: -150px;
 }
-
 .last-section {
     margin-bottom: 70px;
     border-radius: 0 0 10px 10px;
@@ -74,7 +73,7 @@
 
 @media (max-width: 768px) {
     .dependency-image {
-        height: 250px;
+        height: 180px;
     }
 
     .image-clip {
@@ -90,7 +89,7 @@
     }
 
     .first-section {
-        margin-top: -35px !important;
+        margin-top: -100px !important;
     }
 
     .section-title {

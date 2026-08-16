@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import { Button, Layout } from 'antd';
+import { Button, Layout , Tooltip} from 'antd';
 import { HashLink as Link } from 'react-router-hash-link';
 import { useLocation } from 'react-router-dom';
 import logo from '../../assets/images/Logo1.svg';
+
 
 import './index.scss';
 
@@ -70,14 +71,18 @@ const Navbar: React.FC = () => {
         )}
 
         {/* دکمه دانلود سالمینا - غیرفعال شده */}
-        <Button 
-          type="primary" 
-          disabled 
-          className="headerDownloadButton" 
-          style={{ height: '40px' }}
-        >
-          دانلود سالمینا
-        </Button>
+<Tooltip title="به‌زودی">
+  <span className="tooltipWrapper">
+    <Button 
+      type="primary" 
+      disabled 
+      className="headerDownloadButton" 
+      style={{ height: '40px' }}
+    >
+      دانلود سالمینا
+    </Button>
+  </span>
+</Tooltip>
       </Header>
     </Layout>
   );

@@ -36,10 +36,23 @@
     padding: 0px 15px;
     z-index: 1;
     white-space: nowrap;
+
+    &:disabled,
+    &.ant-btn-disabled {
+        background-color: #018A08 !important;
+        color: #ffffff !important;
+        border: none;
+        text-shadow: none;
+    }
 }
 
 .navbar .headerDownloadButton:hover {
     background: #45a049 !important;
+}
+
+
+.tooltipWrapper {
+    display: inline-block;
 }
 
 .desktopMenu {

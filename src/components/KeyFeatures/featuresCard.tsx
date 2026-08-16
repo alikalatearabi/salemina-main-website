@@ -1,4 +1,5 @@
 import React from 'react';
+import JustifyText from '../JustifyText/justifyText';
 import './style.scss'
 
 interface FeaturesCardProps {
@@ -13,7 +14,7 @@ const FeaturesCard: React.FC<FeaturesCardProps> = ({ width, icon, title, descrip
         <div className='featureCard' style={{ width: `${width}` }}>
             <img src={icon} alt='performanceIcon' className='featureCardIcon' />
             <h2>{title}</h2>
-            <span>{description}</span>
+            <JustifyText text={description} className="featureCardDesc" />
         </div>
     );
 }

@@ -1,4 +1,5 @@
 import React from 'react';
+import JustifyText from '../JustifyText/justifyText';
 import './style.scss';
 
 interface InfoCardProps {
@@ -19,7 +20,7 @@ const InfoCard: React.FC<InfoCardProps> = ({ title, description, direction, imag
         >
             <div className="infoCardText">
                 <h2>{title}</h2>
-                <p>{description}</p>
+                <JustifyText text={description} className="infoCardDesc" />
             </div>
             
             <div className="infoCardImage"> 

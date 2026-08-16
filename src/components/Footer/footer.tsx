@@ -1,5 +1,6 @@
-import { Button } from 'antd'
-import { Link } from 'react-router-dom'
+import { Button, Tooltip } from 'antd'
+import { HashLink as Link } from 'react-router-hash-link'
+import { useLocation } from 'react-router-dom'
 import './style.scss'
 
 import downloadIcon from '../../assets/icons/download.svg'
@@ -11,6 +12,9 @@ import youtube from '../../assets/icons/youtube.svg'
 import facebook from '../../assets/icons/facebook.svg' 
 
 export default function Footer() {
+  const location = useLocation();
+  const isHomePage = location.pathname === '/';
+
   return (
     <div className='footer'>
       <div className='footerTitle'>
@@ -18,26 +22,47 @@ export default function Footer() {
       </div>
       
       <div className='footerLinksWrapper'>
-        <Link to="/#keyFeatures" className="footerLink">ویژگی ها</Link>
-        <Link to="/howItWorks" className="footerLink">نحوه کارکرد</Link>
-        <Link to="/aboutUs" className="footerLink">درباره ما</Link>
-        <Link to="/contact" className="footerLink">تماس با ما</Link>
-        <Link to="/#blogSection" className="footerLink">وبلاگ</Link>
+        {isHomePage ? (
+          <Link smooth to="#keyFeatures" className="footerLink">ویژگی ها</Link>
+        ) : (
+          <Link to="/#keyFeatures" className="footerLink">ویژگی ها</Link>
+        )}
+        <Link to="/dependency" className="footerLink">نحوه کارکرد</Link>
+        <Link to="/story" className="footerLink">درباره ما</Link>
+        {isHomePage ? (
+          <Link smooth to="#blogSection" className="footerLink">وبلاگ</Link>
+        ) : (
+          <Link to="/#blogSection" className="footerLink">وبلاگ</Link>
+        )}
       </div>
       
+      {/* بقیه بدون تغییر */}
+      
       <div className='footerDownloadLinksWrapper'>
-        <Button type="primary" disabled className='directDownload' href="" download>
-          <img src={downloadIcon} alt='directDownloadButton' />
-          <span>دانلود مستقیم</span>
-        </Button>
-        <Button type="primary" className='unDirectDownload' href="" download>
-          <img src={bazarIcon} alt='unDirectDownload' />
-          <span>دانلود از کافه بازار</span>
-        </Button>
-        <Button type="primary" className='unDirectDownload' href="" download>
-          <img src={myketIcon} alt='unDirectDownload' />
-          <span>دانلود از مایکت</span>
-        </Button>
+        <Tooltip title="به‌زودی">
+          <span className="tooltipWrapper">
+            <Button type="primary" disabled className='directDownload' href="" download>
+              <img src={downloadIcon} alt='directDownloadButton' />
+              <span>دانلود مستقیم</span>
+            </Button>
+          </span>
+        </Tooltip>
+        <Tooltip title="به‌زودی">
+          <span className="tooltipWrapper">
+            <Button type="primary" disabled className='unDirectDownload' href="" download>
+              <img src={bazarIcon} alt='unDirectDownload' />
+              <span>دانلود از کافه بازار</span>
+            </Button>
+          </span>
+        </Tooltip>
+        <Tooltip title="به‌زودی">
+          <span className="tooltipWrapper">
+            <Button type="primary" disabled className='unDirectDownload' href="" download>
+              <img src={myketIcon} alt='unDirectDownload' />
+              <span>دانلود از مایکت</span>
+            </Button>
+          </span>
+        </Tooltip>
       </div>
       
       <div className='footerSocialMedia'>

@@ -20,13 +20,14 @@
         color: #464E59;
         font-size: 20px;
         text-align: justify;
+        text-justify: inter-word;
         line-height: 1.8;
     }
 
-    span {
-        color: #018A08;
-        font-size: 18px;
-    }
+    .dependencyLink span {
+    color: #018A08;
+    font-size: 18px;
+}
 
     .dependencyLink {
         display: flex;

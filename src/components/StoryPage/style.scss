@@ -61,13 +61,16 @@
 }
 
 .story-list-item {
+    margin-bottom: 20px;
+}
+
+.story-list-text {
     color: #464e59;
     font-size: 20px;
     line-height: 2.2;
-    margin-bottom: 20px;
     text-align: justify;
+    text-align-last: right;
 }
-
 @media (max-width: 768px) {
     .story-image {
         height: 250px;
@@ -98,10 +101,13 @@
     }
 
     .story-list-item {
-        font-size: 16px;
-        line-height: 2;
-        margin-bottom: 15px;
-    }
+    margin-bottom: 15px; 
+}
+
+.story-list-text {
+    font-size: 16px;   
+    line-height: 2;
+}
 }
 
 @media (max-width: 480px) {
@@ -124,7 +130,11 @@
     }
 
     .story-list-item {
-        font-size: 15px;
-        margin-bottom: 12px;
-    }
+    margin-bottom: 15px;  
+}
+
+.story-list-text {
+    font-size: 16px;   
+    line-height: 2;
+}
 }

@@ -1,6 +1,6 @@
 .infoCard {
     width: 100%;
-    padding: 100px 120px;
+    padding: 30px 120px;
     font-family: 'yekan';
     display: flex;
     align-items: center;
@@ -20,15 +20,13 @@
             direction: rtl;
         }
 
-        p {
+        .infoCardDesc {
            font-size: 20px;
            text-align: justify; 
            text-align-last: right; 
            direction: rtl;
            color: #464E59; 
            line-height: 1.8; 
-           letter-spacing: normal !important;
-           word-spacing: normal !important;
         }
     }
 
@@ -46,7 +44,6 @@
         }
     }
 
-    /* === Responsive adjustments === */
     @media (max-width: 1024px) {
         padding: 50px;
 
@@ -54,7 +51,7 @@
             font-size: 28px;
         }
 
-        .infoCardText p {
+        .infoCardText .infoCardDesc {
             font-size: 18px;
         }
     }
@@ -72,7 +69,7 @@
                 text-align: center;
             }
 
-            p {
+            .infoCardDesc {
                 text-align: justify;
                 text-align-last: right;
             }
@@ -86,5 +83,22 @@
                 max-width: 300px; 
             }
         }
+    }
+}
+
+/* فقط اولین کارت (بعد از KeyFeatures) پدینگ بالای کمتری داره */
+#infoCardSection {
+    padding-top: 0px;
+}
+
+@media (max-width: 1024px) {
+    #infoCardSection {
+        padding-top: 0px;
+    }
+}
+
+@media (max-width: 768px) {
+    #infoCardSection {
+        padding-top: 0px;
     }
 }

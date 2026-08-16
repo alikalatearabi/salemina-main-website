@@ -64,7 +64,10 @@
         gap: 20px;
         margin: 0 auto 40px auto;
         width: 100%;
-        
+
+        .tooltipWrapper {
+            display: inline-block;
+        }
 
         .directDownload,
         .unDirectDownload {
@@ -93,6 +96,13 @@
                 background: #007306 !important;
                 color: white !important;
             }
+            &:disabled,
+            &.ant-btn-disabled {
+                background-color: #018A08 !important;
+                color: #ffffff !important;
+                border: none;
+                text-shadow: none;
+            }
         }
 
         .unDirectDownload {
@@ -100,6 +110,13 @@
             &:hover {
                 background: #232a34 !important;
                 color: white !important;
+            }
+            &:disabled,
+            &.ant-btn-disabled {
+                background-color: #181D25 !important;
+                color: #ffffff !important;
+                border: none;
+                text-shadow: none;
             }
         }
     }
@@ -181,6 +198,12 @@
         .footerDownloadLinksWrapper {
             flex-direction: column;
             gap: 15px;
+
+            .tooltipWrapper {
+                display: block;
+                width: 100%;
+                max-width: 320px;
+            }
 
             .directDownload,
             .unDirectDownload {
