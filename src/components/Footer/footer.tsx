@@ -81,17 +81,16 @@ export default function Footer() {
           href='https://trustseal.enamad.ir/?id=7525031&Code=OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz'
         >
           <img 
-            referrerPolicy='origin' 
-            src='https://trustseal.enamad.ir/logo.aspx?id=7525031&Code=OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz' 
-            alt='نماد اعتماد الکترونیکی سالمینا' 
-            style={{ cursor: 'pointer' }} 
-            code='OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz'
-            
-            onError={(e) => {
-              e.currentTarget.onerror = null; 
-              e.currentTarget.src = "https://cdn.zarinpal.com/badges/trustLogo/enamad.png"; 
-            }}
-          />
+  referrerPolicy='origin' 
+  src='https://trustseal.enamad.ir/logo.aspx?id=7525031&Code=OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz' 
+  alt='نماد اعتماد الکترونیکی سالمینا' 
+  style={{ cursor: 'pointer' }} 
+  {...{ code: 'OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz' }}
+  onError={(e) => {
+    e.currentTarget.onerror = null;
+    e.currentTarget.src = "https://cdn.zarinpal.com/badges/trustLogo/enamad.png"; 
+  }}
+/>
         </a>
       </div>
 
