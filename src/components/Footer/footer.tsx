@@ -72,6 +72,29 @@ export default function Footer() {
         <a href="#"><img src={linkedin} alt='linkedin' /></a>
       </div>
 
+
+       <div className='footerCertificates'>
+        <a 
+          referrerPolicy='origin' 
+          target='_blank' 
+          rel="noreferrer"
+          href='https://trustseal.enamad.ir/?id=7525031&Code=OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz'
+        >
+          <img 
+            referrerPolicy='origin' 
+            src='https://trustseal.enamad.ir/logo.aspx?id=7525031&Code=OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz' 
+            alt='نماد اعتماد الکترونیکی سالمینا' 
+            style={{ cursor: 'pointer' }} 
+            code='OPi6wo6BNHJDK6W0ZNrBHTUe8dqBBAIz'
+            
+            onError={(e) => {
+              e.currentTarget.onerror = null; 
+              e.currentTarget.src = "https://cdn.zarinpal.com/badges/trustLogo/enamad.png"; 
+            }}
+          />
+        </a>
+      </div>
+
       <div className='footerCopyright'>
         <span>سیاست حفظ حریم خصوصی</span>
         <div className='separator'></div>

@@ -144,6 +144,40 @@
                 transform: scale(1.1);
             }
         }
+
+    }
+    .footerCertificates {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 35px auto;
+
+        a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #ffffff;
+            width: 95px;          
+            height: 105px;        
+            padding: 8px;
+            border-radius: 14px;
+            border: 1px solid #e8edf2;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            transition: all 0.3s ease;
+
+            &:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+                border-color: #018A08; 
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                display: block;
+            }
+        }
     }
 
     .footerCopyright {
@@ -192,6 +226,13 @@
                 padding: 8px 0;
                 width: 120px;
                 font-size: 14px;
+            }
+        }
+
+        .footerCertificates {
+            margin-bottom: 30px;
+            a img {
+                width: 70px;
             }
         }
 
